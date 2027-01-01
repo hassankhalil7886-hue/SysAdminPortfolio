@@ -3,7 +3,7 @@
 ## About
 I work in first-line IT support and I'm working towards a junior systems administrator role. This repo is where I build those skills and document the journey as I go.
 
-I learn by building things and breaking them. Each section is a hands-on lab in my own home lab: I build it, test it, record what went wrong and write down what I learnt. The aim is to show what I can actually do, not just what I've read about.
+I learn by building things and breaking them. Each section is a hands-on lab in my own home lab: I build it, test it, record what went wrong and write down what I learnt. The aim is to show what I can actually do and actually become good at what I do because skills matter alot but also have something where I can look back at to look at my progress but also have like a learning "goldmine".
 
 **How this repo works**
 - Each section follows the same pattern: a walkthrough explaining what I built and why, evidence (screenshots and test results), the scripts I wrote, and a problem log of faults I hit and how I fixed them.
